@@ -29,7 +29,7 @@ import com.indioalba.moviesapp.R
 import com.indioalba.moviesapp.data.Movie
 import com.indioalba.moviesapp.ui.screens.Screen
 
-
+// Detail Screen DetailViewmodel MoviesRepository RetrofitService MovieDetailData
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(
